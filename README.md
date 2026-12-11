@@ -20,7 +20,7 @@ My current focus is on **wafer defect inspection, embedded AI, FPGA/digital syst
 
 🤖 Exploring **Machine Learning & Embedded AI**
 
-⚡ Building with **STM32, ESP32 & FPGA**
+⚡ Building with **ESP32 & FPGA**
 
 🧠 Interested in **Digital IC Design & Hardware Acceleration**
 
@@ -42,7 +42,6 @@ My current focus is on **wafer defect inspection, embedded AI, FPGA/digital syst
 ### ⚡ Embedded & Hardware
 
 <p align="left">
-<img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/>
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
 <img src="https://img.shields.io/badge/FPGA-6C3483?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Xilinx_Vivado-FF0000?style=for-the-badge"/>
@@ -168,7 +167,6 @@ Semiconductor
 
 Embedded
      │
-     ├── STM32
      ├── ESP32
      ├── Sensors
      └── Real-time Systems
@@ -208,19 +206,6 @@ AI / Computer Vision
 <p align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=battousai1504-semi&theme=tokyo-night&hide_border=true"/>
 </p>
-
----
-
-# 🚀 2026 Goals
-
-* [ ] Build a prototype **wafer optical inspection system**
-* [ ] Develop a precision **X-Y-Z motion platform**
-* [ ] Improve wafer defect classification performance
-* [ ] Explore industrial camera + optical illumination systems
-* [ ] Build more STM32 / ESP32 embedded projects
-* [ ] Strengthen FPGA & Verilog skills
-* [ ] Learn more about semiconductor manufacturing
-* [ ] Bridge AI algorithms with real hardware
 
 ---
 
