@@ -73,65 +73,36 @@ My current focus is on **wafer defect inspection, embedded AI, FPGA/digital syst
 
 ## 🧠 WM-811K Wafer Defect Inspection
 
-A research-oriented machine learning pipeline for **wafer-map defect classification, localization, explainability and deployment**.
+> Benchmark of classical ML, ResNet-50 and EfficientNet-B4 for wafer-map defect classification, with ONNX export.
 
-The project evaluates classical machine learning and deep-learning approaches and includes validation, model comparison, explainability and ONNX deployment.
+- **0.9045** test macro-F1
+- ONNX FP16 model, **p95 latency 3.3 ms** on an RTX 3050 Ti
 
-### Highlights
+`Python` `PyTorch` `OpenCV` `scikit-learn` `ONNX`
 
-* Full labeled WM-811K pipeline
-* Classical feature engineering
-* ResNet-50 / EfficientNet-B4
-* Weak-label YOLO localization
-* Multi-task classification + segmentation
-* CAM explainability
-* ONNX FP16 deployment
-* Reproducibility and statistical validation
+📂 [Repository](https://github.com/battousai1504-semi/wm811k-application)
 
-### Tech
+## 📷 Edge AI Classroom Attendance (ESP32-S3)
 
-`Python` `OpenCV` `PyTorch` `TensorFlow` `Keras` `scikit-learn` `YOLO` `ONNX`
+> Individual project: a camera device that recognises faces on the chip and records attendance.
 
-📂 **Repository:**
-[WM-811K Application](https://github.com/battousai1504-semi/wm811k-application)
+- On-device face recognition (ESP-DL); audio greetings run in a separate UART queue, so a speaker fault cannot block attendance
+- CRC-checked flash outbox with HTTPS retry/backoff and server-side event-ID deduplication: events survive Wi-Fi loss and resync without duplicates
+- Teacher dashboard with sessions, audited corrections and CSV export
 
----
+`C` `ESP-IDF` `ESP-DL` `UART` `HTTPS` `Google Apps Script`
 
-## 👁️ Face Recognition Lab
+📂 [Repository](https://github.com/battousai1504-semi/Attendance-System)
 
-Computer vision experimentation platform for **face recognition and biometric identification**.
+## 🐧 Embedded Linux Labs (ARMv7 / QEMU)
 
-The project explores camera-based face recognition using Python and OpenCV/DeepFace.
+> Team of 4 at FPT University. I wrote Lab 1 and maintain the repository.
 
-### Tech
+- U-Boot and Linux 5.15 built for ARMv7, BusyBox initramfs, 2-core SMP boot on QEMU
 
-`Python` `OpenCV` `DeepFace`
+`U-Boot` `Linux 5.15` `Device Tree` `BusyBox` `QEMU`
 
-📂 **Repository:**
-[Face Recognition Lab](https://github.com/battousai1504-semi/Face-Recognize-For-CDP)
-
----
-
-## 🧑‍🎓 Biometric Attendance System
-
-An embedded biometric attendance system designed around **face recognition and automated attendance management**.
-
-### Main direction
-
-* Camera-based student identification
-* Embedded AI
-* Attendance recording
-* Student data management
-* Potential voice feedback / real-time interaction
-
-### Tech
-
-`ESP32-S3` `Computer Vision` `Embedded Systems` `Python` `AI`
-
-📂 **Repository:**
-[CDP Biometric Attendance](https://github.com/battousai1504-semi/CDP-Biometric-Attendance)
-
----
+📂 [Repository](https://github.com/battousai1504-semi/linux-os-labs-and-assignments)
 
 # 🔬 Current Research Direction
 
