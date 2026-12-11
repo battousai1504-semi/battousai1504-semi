@@ -201,14 +201,6 @@ AI / Computer Vision
 
 ---
 
-# 📈 Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=battousai1504-semi&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
 # 📫 Connect With Me
 
 <p align="left">
