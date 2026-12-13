@@ -1,8 +1,6 @@
 # 👋 Hi, I'm Hai Dang Pham
 
-### Semiconductor Engineering Student · Embedded Systems · Computer Vision · AI
-
-> **Building intelligent systems at the intersection of hardware, software and semiconductor technology.**
+### Semiconductor Engineering Student · Semiconductor test & packaging · Embedded Linux
 
 I'm a **Semiconductor Engineering student** interested in building systems that combine **hardware, embedded software, computer vision and machine learning**.
 
